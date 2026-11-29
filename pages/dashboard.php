@@ -11,7 +11,8 @@ if (!$usuario || !isset($usuario['tipo'])) {
 if ($usuario['tipo'] === 'paciente') {
     require __DIR__ . '/homePaciente.php';
 } elseif ($usuario['tipo'] === 'personal') {
-    require __DIR__ . '/homePersonal.php';
+    $esAdmin = mb_strtolower(trim($usuario['cargo'] ?? ''), 'UTF-8') === 'administrador';
+    require __DIR__ . ($esAdmin ? '/homeAdmin.php' : '/homePersonal.php');
 } else {
     header('Location: login');
     exit;
