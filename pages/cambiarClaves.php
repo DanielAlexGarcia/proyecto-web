@@ -131,6 +131,7 @@ $seccionInicial = (($_GET['seccion'] ?? '') === 'pin') ? 'pin' : 'password';
         .sec { display: none; }
         .sec.on { display: block; }
     </style>
+    <link rel="icon" type="image/png" href="images/icon.png">
 </head>
 
 <body>

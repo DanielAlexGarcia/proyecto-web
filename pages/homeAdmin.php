@@ -112,6 +112,7 @@ $nombreAdmin = $u['nombre_completo'] ?? 'Administrador';
     <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
     <link rel="stylesheet" href="css/tema.css">
     <script src="JS/tema.js"></script>
+    <link rel="icon" type="image/png" href="images/icon.png">
 </head>
 
 <body x-data="panelAdmin()">

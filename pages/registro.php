@@ -375,6 +375,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     .chk { display: flex; gap: .5rem; font-weight: 400; align-items: center; margin-top: .6rem; }
     .chk input { width: auto; }
   </style>
+  <link rel="icon" type="image/png" href="images/icon.png">
 </head>
 
 <body>

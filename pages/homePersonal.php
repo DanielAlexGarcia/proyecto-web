@@ -605,6 +605,7 @@ $jsonAttr = JSON_HEX_APOS | JSON_HEX_QUOT | JSON_HEX_AMP | JSON_HEX_TAG | JSON_U
     <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
     <link rel="stylesheet" href="css/tema.css">
     <script src="JS/tema.js"></script>
+    <link rel="icon" type="image/png" href="images/icon.png">
 </head>
 
 <body x-data="panelPersonal()">

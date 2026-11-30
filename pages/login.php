@@ -175,6 +175,7 @@ $captchaImg = generarCaptcha();
     <link rel="stylesheet" href="css/styles.css">
     <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"></script>
     <script src="JS/popperValidacion.js"></script>
+    <link rel="icon" type="image/png" href="images/icon.png">
 </head>
 
 <body>
